@@ -1,60 +1,86 @@
-# Move Smart
+# Calendar Ops
 
-**How to use AI on a decision that matters, without giving up judgment.**
+**Running my personal calendar like an operations system.**
 
-It's easy to ask AI a question. It's harder to know when to trust the answer. Move Smart is my attempt to figure that out, using a real decision as the test.
+My schedule, bills and appointments were spread across three calendars with no single view of the day. I treated it like an ops problem: I moved everything into one system, sorted it into color-coded categories, and designed a live iPhone widget to run my day, testing and fixing it with daily use.
 
-## The project
+## The problem
 
-Two tools, one real-world test.
+- Three separate Apple calendars (Personal, Work, Bills)
+- Duplicate events and default work blocks I didn't need
+- Bills, paydays and appointments competing for attention
+- No quick way to see what today actually looks like
 
-1. **The Playbook:** a short, plain-English guide for using AI safely. It walks through choosing the right task, setting safety rules, running a small pilot, measuring what happens, and deciding what to do next.
-2. **The City Dashboard:** an interactive tool that compares cities using public data, so a big decision rests on clear criteria instead of a gut feeling.
-3. **The Test:** I'm using both to plan a real cross-country move, and keeping an honest record of how it goes.
+## Goals
 
-## Why I built it
+- One calendar of record
+- See what today looks like at a glance
+- Bills and money dates easy to spot
+- Low upkeep: one tap to act or open the details
 
-I wanted to practice three skills in one project:
+## Approach
 
-- **AI fluency:** knowing where AI helps and where it doesn't
-- **Program management:** planning, running, and measuring something from start to finish
-- **Strategy:** deciding what's worth doing, and why
+1. **Inventory:** exported each calendar and reviewed what was there.
+2. **Moving:** moved upcoming events into Google Calendar, dropped old and default events, and kept paydays with their notes.
+3. **Categories:** grouped about 170 events and repeating series into color groups.
+4. **Interface:** designed a Home Screen widget for small, medium, large and extra large sizes, each with its own layout.
+5. **Testing:** used it every day and fixed what got in the way.
 
-## What's inside
+## Color system
 
-| Folder | What you'll find |
+| Color | Category |
 | --- | --- |
-| `playbook/` | The six-part guide, with worksheets and checklists |
-| `dashboard/` | The interactive city comparison, the public data behind it, and where that data came from |
-| `test-log/` | A record of what Claude has helped with, what it got wrong, and what I double-checked myself |
+| Blue | Bills and payments |
+| Green | Paydays, savings moves, work |
+| Pink | Self-care, appointments, travel, errands, birthdays |
+| Purple | Social plans and anniversaries |
+| Yellow | Pet care |
+| Grey | Pet-sitting jobs |
 
-## The playbook in six steps
+The widget uses the same colors, softened to fit its sage design, so the calendar and the widget read as one system.
 
-1. **Look first.** Map what's happening and where time leaks.
-2. **Pick the right task.** Choose something repeatable, low-risk, and easy to check.
-3. **Set the safety rules.** Decide what never goes into an AI tool and what always gets a second look.
-4. **Run a small pilot.** Keep it time-boxed, with weekly check-ins.
-5. **Measure it.** Track a few simple numbers: time saved, mistakes caught, how it felt, what it cost.
-6. **Decide.** Keep going, adjust, or stop, based on evidence.
+## Widget features
 
-## Privacy and honesty
+- Week strip with arrows and a back-to-today button
+- Event rows that open the event in Google Calendar
+- Done button with a second tap to confirm
+- "End of list" marker so paging never feels endless
+- Notes shown under events
+- Full-width "Open Google Calendar" button that opens the day you're viewing
 
-- This repo is public, so personal details (finances, addresses, other people's private information) are left out on purpose.
-- The dashboard uses public data only, with sources listed.
-- Real results are labeled as real. Anything simulated or illustrative is labeled as such.
-- Everything AI produces gets reviewed before it goes in, and the test log shows where it needed fixing.
+## What I tested and changed
 
-## Status
+| What I noticed | What I changed |
+| --- | --- |
+| "Again" after the first Done tap was confusing | Renamed it to "Delete" |
+| Week arrows jumped to the wrong day | Each week now starts on its Sunday |
+| The last page repeated events | Added an end-of-list row |
+| Events past a certain date were missing | Raised the event limit |
+| Tapping blank space opened the wrong app | Added a full-width button that opens Google Calendar on the day you're viewing |
 
-🚧 **In progress.** Started October 2026.
+## Results
 
-- [x] Problem statement and safety rules
-- [ ] Playbook draft
-- [ ] Dashboard build
-- [ ] Real-world test and log
-- [ ] Final write-up
+- 3 calendars merged into 1
+- About 170 events and series sorted into categories
+- Seeing my day takes seconds instead of opening and scrolling an app
+
+## What I'd do next
+
+- Limit Done to to-dos and meds, so appointments and bills can't be deleted by accident
+- Add a "bills due this week" count
+
+## Demo
+
+🎬 Screenshots and a short walkthrough video are coming in January 2027. They will use a demo calendar with sample events only.
+
+## Privacy
+
+This repo is public, so real bill amounts, account details, appointment names and other people's names and birthdays are left out on purpose. All screenshots use sample data.
+
+## Earlier project
+
+My first project in this repo, **Move Smart** (an AI playbook tested on a real move), is kept in [`archive/move-smart`](archive/move-smart/).
 
 ## About
 
-Built by Linh Phan, with Claude as a working partner. 
-Questions and feedback are welcome.
+Built by Linh Phan, with Claude as a working partner. Questions and feedback are welcome.
