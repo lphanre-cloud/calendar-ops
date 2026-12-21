@@ -46,7 +46,7 @@ I wanted to practice three skills in one project:
 
 ## Status
 
-🚧 **In progress.** Started October 2026.
+⏸️ **Paused.** Started October 2026 and archived in December 2026 so this repo could feature Calendar Ops.
 
 - [x] Problem statement and safety rules
 - [ ] Playbook draft
@@ -56,5 +56,5 @@ I wanted to practice three skills in one project:
 
 ## About
 
-Built by Linh Phan, with Claude as a working partner. 
+Built by Linh Phan, using Claude (AI) to help with the build.
 Questions and feedback are welcome.
