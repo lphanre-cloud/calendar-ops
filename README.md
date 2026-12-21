@@ -52,7 +52,7 @@ The widget uses the same colors, softened to fit its sage design, so the calenda
 
 | What I noticed | What I changed |
 | --- | --- |
-| "Again" after the first Done tap was confusing | Renamed it to "Delete" |
+| "Again" after the first Done tap was confusing | Renamed it to "Confirm" |
 | Week arrows jumped to the wrong day | Each week now starts on its Sunday |
 | The last page repeated events | Added an end-of-list row |
 | Events past a certain date were missing | Raised the event limit |
@@ -66,12 +66,16 @@ The widget uses the same colors, softened to fit its sage design, so the calenda
 
 ## What I'd do next
 
-- Limit Done to to-dos and meds, so appointments and bills can't be deleted by accident
+- Limit Done to to-dos only, so appointments and bills can't be deleted by accident
 - Add a "bills due this week" count
 
 ## Demo
 
-🎬 Screenshots and a short walkthrough video are coming in January 2027. They will use a demo calendar with sample events only.
+![Sage Week widget with sample events, showing the Done and Confirm buttons](assets/2026-12-20-sage-week-demo.png)
+
+*Sample events only, not my real calendar.*
+
+🎬 A short walkthrough video is coming in January 2027, also using a demo calendar.
 
 ## Privacy
 
@@ -83,4 +87,4 @@ My first project in this repo, **Move Smart** (an AI playbook tested on a real m
 
 ## About
 
-Built by Linh Phan, with Claude as a working partner. Questions and feedback are welcome.
+Built by Linh Phan, using Claude (AI) to help with the build. Questions and feedback are welcome.
